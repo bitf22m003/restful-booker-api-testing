@@ -59,14 +59,12 @@ Run order matters, because later requests depend on values saved by earlier ones
 The token is created automatically by the first request, so no manual setup is needed.
 
 ### Notes on the test data
-The five bookings used by the data-driven run are defined in the pre-request script of the **Post data** request. The same data is provided in `booking_data.csv`, so it can also be used as an iteration data file where your Postman plan supports it, or with Newman:
+The five bookings used by the data-driven run are defined in the `booking_data.csv`, so it can also be used as an iteration data file where your Postman plan supports it, or with Newman:
 
 ```bash
 npm install -g newman
 newman run "First Project.postman_collection.json" -e QA.postman_environment.json -d booking_data.csv
 ```
-
-If you run it with the CSV file, make sure the **Post data** request reads its values from the data file instead of the pre-request script.
 
 ## API behavior noted during testing
 
