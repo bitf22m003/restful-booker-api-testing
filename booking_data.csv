@@ -1,0 +1,6 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds
+Alina,Idrees,150,true,2026-12-20,2026-12-25,Breakfast
+Sara,Khan,220,false,2026-12-22,2026-12-27,Dinner
+Ahmed,Ali,300,true,2026-12-24,2026-12-30,Airport pickup
+Fatima,Noor,180,true,2027-01-02,2027-01-05,Late checkout
+Hamza,Raza,260,false,2027-01-10,2027-01-15,Extra bed
